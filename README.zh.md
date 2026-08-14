@@ -1,5 +1,7 @@
 # llm-adaptive
 
+[![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)
+
 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的 adaptive 模型路由插件。在模型选择器（/model）中提供 `adaptive` 选项：每个 LLM 请求先由 flash 分类器判难度（low / medium / high / critical），再按配置驱动的路由链自动转发到对应后端 provider。
 
 ## 功能

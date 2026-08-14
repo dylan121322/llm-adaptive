@@ -1,5 +1,7 @@
 # llm-adaptive
 
+[![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)
+
 Adaptive model routing plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Adds an `adaptive` provider to the model picker: every LLM request is classified by a flash classifier (low / medium / high / critical) and routed to the matching backend provider through config-driven chains.
 
 ## Features
