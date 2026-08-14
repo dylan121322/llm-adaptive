@@ -1,0 +1,3 @@
+- insert:
+    - id: llm-adaptive
+      name: llm-adaptive

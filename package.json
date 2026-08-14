@@ -1,0 +1,23 @@
+{
+  "name": "llm-adaptive",
+  "version": "0.1.0",
+  "description": "Adaptive model routing for DeepSeek Harness: per-request complexity classification with automatic provider routing.",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "llm",
+    "model-routing",
+    "adaptive"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": ">=0.0.1-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
